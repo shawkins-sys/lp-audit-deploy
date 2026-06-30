@@ -1,0 +1,17 @@
+<svg width="64" height="64" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tileGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E3A5F"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="checkGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E3A5F"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="512" height="512" rx="96" fill="url(#tileGrad)"/>
+  <g transform="translate(116,108) scale(2.8)">
+    <path d="M50 6 L82 18 Q86 19.5 86 24 L86 50 C86 73 71 87 50 95 C29 87 14 73 14 50 L14 24 Q14 19.5 18 18 Z" fill="#FFFFFF"/>
+    <path d="M34 51 L45 62 L68 37" fill="none" stroke="url(#checkGrad)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
